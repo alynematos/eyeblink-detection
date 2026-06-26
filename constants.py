@@ -1,0 +1,19 @@
+# Landmarks dos olhos
+
+LEFT_EYE = [
+    362, 385, 387,
+    263, 373, 380
+]
+
+RIGHT_EYE = [
+    33, 160, 158,
+    133, 153, 144
+]
+
+# EAR
+EAR_THRESHOLD = 0.25
+CONSECUTIVE_FRAMES = 3
+
+MAX_GRAPH_POINTS = 100
+
+CAMERA_INDEX = 0
